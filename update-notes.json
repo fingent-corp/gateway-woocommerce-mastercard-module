@@ -1,0 +1,10 @@
+{
+	"1.5.6": {
+		"title": "Important update notes",
+		"items": [
+			"Critical security and stability improvements — please update as soon as possible.",
+			"Review gateway settings after updating, especially Save Cards / tokenization if your MID does not support it.",
+			"Clear any WordPress object cache after the update if the Plugins screen still shows the old version."
+		]
+	}
+}
